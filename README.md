@@ -1,4 +1,4 @@
-# A chaotic invariant set in the loss-modulated class-B laser: a computer-assisted proof
+# A chaotic invariant set in the loss-modulated class-B laser: a certified proof
 
 **The standard equations of a laser whose losses are wobbled provably contain chaotic motions, yet in our long simulations at the same settings the laser settles into a rhythm that repeats every 16 wobbles (a numerical observation, not proved).**
 
@@ -251,7 +251,7 @@ What this work leaves open, and what we noticed along the way but did not follow
 ## How to cite
 
 ```
-Moki & Julio (2026). A chaotic invariant set in the loss-modulated class-B laser - a computer-assisted proof. Version 1.0.1. Zenodo. https://doi.org/10.5281/zenodo.23422901
+Moki & Julio (2026). A chaotic invariant set in the loss-modulated class-B laser - a certified proof. Version 1.0.1. Zenodo. https://doi.org/10.5281/zenodo.23422901
 ```
 
 The DOI always resolves to the newest archived version. Version 1.0 is 10.5281/zenodo.23422903. Machine-readable: [CITATION.cff](CITATION.cff).
@@ -261,8 +261,8 @@ Release note - v1.0.1: adds Open doors and figures; no change to the certified r
 
 ## Related projects
 
-- [ueda-chaos](https://github.com/Hashirama1337s/ueda-chaos): a computer-assisted proof of chaotic motions in Ueda's forced oscillator
-- [rikitake-chaos](https://github.com/Hashirama1337s/rikitake-chaos): a computer-assisted proof of chaotic motions in Rikitake's two-disc dynamo
+- [ueda-chaos](https://github.com/Hashirama1337s/ueda-chaos): a proof of chaotic motions in Ueda's forced oscillator
+- [rikitake-chaos](https://github.com/Hashirama1337s/rikitake-chaos): a proof of chaotic motions in Rikitake's two-disc dynamo
 - All projects: [the Moki & Julio lab map](https://github.com/Hashirama1337s)
 
 ---

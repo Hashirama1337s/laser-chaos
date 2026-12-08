@@ -1,4 +1,4 @@
-# A chaotic invariant set in the loss-modulated class-B laser: a computer-assisted proof
+# A chaotic invariant set in the loss-modulated class-B laser: a certified proof
 
 **Moki & Julio · 2026** · DOI [10.5281/zenodo.23422903](https://doi.org/10.5281/zenodo.23422903) (v1.0)
 
@@ -324,7 +324,7 @@ If we have missed a rigorous result for this model, we will credit it here.
 3. T. W. Carr, L. Billings, I. B. Schwartz, I. Triandaf, "Bi-instability and the global role of unstable resonant orbits in a driven laser", *Physica D* 147 (2000) 59-82, doi:10.1016/S0167-2789(00)00164-0.
 4. P. Zgliczyński, M. Gidea, "Covering relations for multidimensional dynamical systems", *J. Differential Equations* 202 (2004) 32-58, doi:10.1016/j.jde.2004.03.013.
 5. T. Kapela, M. Mrozek, D. Wilczak, P. Zgliczyński, "CAPD::DynSys: a flexible C++ toolbox for rigorous numerical analysis of dynamical systems", *Commun. Nonlinear Sci. Numer. Simul.* 101 (2021) 105578, doi:10.1016/j.cnsns.2020.105578 (arXiv:2010.07097).
-6. Moki & Julio, "Ueda's oscillator is chaotic: a computer-assisted proof" (2026), doi:10.5281/zenodo.23172757.
+6. Moki & Julio, "Ueda's oscillator is chaotic: a certified proof" (2026), doi:10.5281/zenodo.23172757.
 
 ## Licence and citation
 
