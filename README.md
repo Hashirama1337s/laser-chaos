@@ -10,37 +10,43 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
-**The big question.** In 1982 a group in Florence drove a CO2 laser into chaos by wobbling, over and over, how much light
+**The question.** In 1982 a group in Florence drove a CO2 laser into chaos by wobbling, over and over, how much light
 leaks out of it. Two equations describe such a laser: one for the light, one for the stock of excited molecules ready to
 emit. A 2025 review by Oppo writes them as its Eq. (27) and studies them by simulation. Do the equations themselves
 contain chaos?
 
-**The picture.** A model railway laid out as a figure-eight: a short loop and a long loop, joined at one junction. Write
+**The analogy.** A model railway laid out as a figure-eight: a short loop and a long loop, joined at one junction. Write
 down any endless timetable of "short" and "long", and some train runs exactly that. Here the track is 24 tiny boxes of
-laser states, and each wobble moves a train on one box. Each piece of track is a proved fact: one wobble stretches each
-box right across the next, overhanging both ends. **Where the picture breaks.** Nobody switches the track: where a train
-starts fixes its whole timetable, and the proof shows only that some starting state fits each timetable. And a train
-set down at any of the 25 places we tried ends up, in simulation, circling a different track altogether.
+laser states, and each wobble moves a train on one box: 6 boxes make the short loop, and the long loop adds an
+18-box detour. Each piece of track is a proved fact: one wobble stretches each box right across the next, overhanging
+both ends. Where the picture breaks: nobody switches the track. Where a train starts fixes its whole timetable, and
+the proof shows only that some starting state fits each timetable. And a train set down at any of the 25 places we
+tried ends up, in simulation, circling a different track altogether.
 
 **The surprise.** The chaos is real but hidden. All 25 starting points we tried settle into a calm rhythm that repeats
-every 16 wobbles, and near it, states draw together instead of flying apart. That rhythm is a numerical result,
-not part of the theorem. The box-chaining theorem is Zgliczyński and Gidea's (2004).
+every 16 wobbles, and near it, states draw together instead of flying apart. That rhythm is a numerical result, not
+part of the theorem. The box-chaining theorem is Zgliczyński and Gidea's (2004).
 
-**What was missing.** As far as our search of 2026-10-16 found, including about 600 papers citing the key earlier
+**What nobody knew.** As far as our search of 2026-10-16 found, including about 600 papers citing the key earlier
 works, nobody had proved chaos in these equations, at any setting.
 
 **Where we are.** At the review's own settings the equations provably contain a chaotic set: infinitely many repeating
 motions, and route patterns that multiply by about 1.055 per wobble. Every calculation returns a range guaranteed to
 contain the true value, rounding included; two separately written programs check the whole chain and reject
-deliberately broken boxes. AI-assisted; nothing here is peer reviewed; full limits below. The theorem says nothing about
-what a typical run does, or how fast nearby states separate (no Lyapunov exponents).
+deliberately broken boxes. What it does not do: the two programs share one numerical library, so a bug inside it would
+affect both; and one early coarse trial had already passed on this design before the pass rules were fixed in writing,
+which is recorded. Nothing here is peer reviewed; full limits below.
 
 **Why it matters.** What a simulation shows and what a proof guarantees can differ: here a proved chaotic set sits right
 beside the calm rhythm the simulations find.
 
-**If you want to build on this.** From `design/`, `python period16.py` (numpy and scipy) prints a point of the 16-wobble
-rhythm and its two multipliers, `[0.63977308 0.00101663]`. Both are below 1, so nearby states are pulled in; proving
-that is an open door below.
+**Magic-trick line.** A laser that every simulation we ran shows ticking in a calm 16-wobble rhythm provably hides
+motions that follow any timetable of short and long loops you care to write down.
+
+**Ceiling line.** One setting of the equations only. The theorem says nothing about what a typical run does, or how
+fast nearby states separate, and the 16-wobble rhythm is seen in simulation, not proved. If you want to build on this:
+from `design/`, `python period16.py` (numpy and scipy) prints a point of the 16-wobble rhythm and its two multipliers,
+`[0.63977308 0.00101663]`. Both are below 1, so nearby states are pulled in; proving that is an open door below.
 
 ## At a glance
 
