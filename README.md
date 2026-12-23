@@ -2,6 +2,8 @@
 
 **The standard equations of a laser whose losses are wobbled provably contain chaotic motions, yet in our long simulations at the same settings the laser settles into a rhythm that repeats every 16 wobbles (a numerical observation, not proved).**
 
+![Chaos hidden in a laser: Chaos provably lives in this model, yet long simulations settle into a rhythm. Every 16 periods, the rhythm repeats (numerical, not proved).](brand/header.svg)
+
 [![DOI 10.5281/zenodo.23422901](brand/doi.svg)](https://doi.org/10.5281/zenodo.23422901) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.0.1
