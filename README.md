@@ -12,6 +12,25 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
+**The question.** In 1982 a group in Florence drove a laser into chaos by wobbling how much light leaks out of it. Two short equations describe such a laser. Do the equations themselves contain chaos?
+
+**The analogy.** Picture a model railway with a short loop and a long loop that meet at one junction. Write down any endless timetable of "short" and "long", and some train runs exactly that. Our track is 24 tiny boxes of laser states, and each wobble moves the train on by one box.
+
+**The surprise.** The chaos is real but hidden. All 25 starting points we tried in simulation settle into a calm rhythm that repeats every 16 wobbles. At this setting, none of our long simulations stays in the chaos that the proof guarantees.
+
+**What nobody knew.** As far as our dated search found, nobody had proved chaos in these equations, at any setting.
+
+**Where we are.** Proved at one published setting: infinitely many repeating motions exist. Two separately written programs check the chain, though they share one numerical library. The 16-wobble rhythm is only seen in simulation. Not yet reviewed by a human expert.
+
+**Why it matters.** What a simulation shows and what a proof guarantees can be different things.
+
+**Magic-trick line.** Laser equations that look perfectly calm in simulation still hide a motion for any timetable of short and long loops you write down.
+
+**Ceiling line.** One setting only, and nothing is proved about what a typical run does.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
 **The question.** In 1982 a group in Florence drove a CO2 laser into chaos by wobbling, over and over, how much light
 leaks out of it. Two equations describe such a laser: one for the light, one for the stock of excited molecules ready to
 emit. A 2025 review by Oppo writes them as its Eq. (27) and studies them by simulation. Do the equations themselves
@@ -46,7 +65,11 @@ beside the calm rhythm the simulations find.
 motions that follow any timetable of short and long loops you care to write down.
 
 **Ceiling line.** One setting of the equations only. The theorem says nothing about what a typical run does, or how
-fast nearby states separate, and the 16-wobble rhythm is seen in simulation, not proved. If you want to build on this:
+fast nearby states separate, and the 16-wobble rhythm is seen in simulation, not proved.
+
+</details>
+
+If you want to build on this:
 from `design/`, `python period16.py` (numpy and scipy) prints a point of the 16-wobble rhythm and its two multipliers,
 `[0.63977308 0.00101663]`. Both are below 1, so nearby states are pulled in; proving that is an open door below.
 
